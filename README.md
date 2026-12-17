@@ -7,3 +7,8 @@ ecommerce_clustering.ipynb — cleaning, encoding, scaling, PCA down to 2 compon
 
 ## Dataset
 The notebook expects ecommerce_user_behavior_8000.csv in the same folder.
+
+## Results
+![E-commerce customer clusters](./ecommerce-customer-clusters.png)
+
+The customer segments after PCA down to two components.
